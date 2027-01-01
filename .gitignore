@@ -1,0 +1,20 @@
+# Python 和本地工具
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.impeccable/
+.env
+.env.*
+
+# 原始素材、成片和同步报告
+ORIGINAL/
+REACTIONS/
+OUTPUT/
+.sync-cache/
+.work/
+*.log
+
+# 本地构建的启动器和 FFmpeg 工具
+*.exe
